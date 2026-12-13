@@ -1,3 +1,10 @@
+// LANTERN TIDE entrypoint (Node 22, standard library only). The game is a dusk-pier fishing
+// game: charge a cast from the lantern-lit pier, hook on the bite, and reel against the
+// tension meter while the fish surges and pulls sideways. Ten original species, a catch log
+// that prices the day's haul, a harbour shop with four upgrade tracks, a day cycle from dawn
+// to night, weather, and a daily coin quest — all in game/ as static files, no network.
+// This program copies game/ and screenshots/ to the output directory and writes dossier.json
+// with the vendored make.fun library, exactly as the harness expects, twice-identical bytes.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
